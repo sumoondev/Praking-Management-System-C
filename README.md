@@ -37,7 +37,7 @@ cd Parking-Management-System-C
 #### Build
 
 ```bash
-gcc -o ParkingManagement main.c
+gcc -o ParkingManagement.exe main.c
 ```
 
 ---
