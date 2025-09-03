@@ -2,7 +2,7 @@
 
 **A simple Windows console parking management system written in C**
 
-A lightweight console application that manages vehicle entries and exits using binary file storage. It prints a receipt (fee: **Rs. 5 / hour**), lists vehicles currently parked, and keeps a history of vehicles that have left. The project is ideal for coursework, learning file I/O in C, or as a starting point for a more complete parking solution.
+A lightweight console application (CLI) that manages vehicle entries and exits using binary file storage. It prints a receipt (fee: **Rs. 5 / hour**), lists vehicles currently parked, and keeps a history of vehicles that have left. The project is ideal for coursework, learning file I/O in C, or as a starting point for a more complete parking solution.
 
 ---
 
